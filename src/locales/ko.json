@@ -1,0 +1,73 @@
+{
+  "common": {
+    "language": "언어",
+    "loading": "불러오는 중…",
+    "emailPlaceholder": "you@example.com",
+    "passwordMinPlaceholder": "8자 이상",
+    "namePlaceholder": "홍길동"
+  },
+  "login": {
+    "title": "로그인",
+    "subtitle": "계정에 로그인하여 서비스를 이용하세요.",
+    "email": "이메일",
+    "password": "비밀번호",
+    "submit": "로그인",
+    "submitting": "로그인 중…",
+    "noAccount": "계정이 없으신가요?",
+    "registerLink": "회원가입",
+    "registeredSuccess": "회원가입이 완료되었습니다. 로그인해 주세요."
+  },
+  "register": {
+    "title": "회원가입",
+    "subtitle": "새 계정을 만들어 서비스를 시작하세요.",
+    "name": "이름",
+    "email": "이메일",
+    "birthDate": "생년월일",
+    "gender": "성별",
+    "genderSelect": "선택하세요",
+    "genderMale": "남성",
+    "genderFemale": "여성",
+    "genderOther": "기타",
+    "password": "비밀번호",
+    "passwordConfirm": "비밀번호 확인",
+    "passwordConfirmPlaceholder": "비밀번호 재입력",
+    "passwordValid": "가능",
+    "passwordInvalid": "비밀번호가 복잡도 규칙을 만족하지 않습니다.",
+    "passwordHint": {
+      "minLength": "8자 이상",
+      "uppercase": "영문 대문자 포함",
+      "lowercase": "영문 소문자 포함",
+      "digit": "숫자 포함",
+      "special": "특수문자 포함"
+    },
+    "submit": "회원가입",
+    "submitting": "가입 처리 중…",
+    "hasAccount": "이미 계정이 있으신가요?",
+    "loginLink": "로그인",
+    "passwordMismatch": "비밀번호가 일치하지 않습니다."
+  },
+  "home": {
+    "logout": "로그아웃",
+    "hero": {
+      "statYears": "경력",
+      "statRole": "현재 역할",
+      "statScope": "수행 범위"
+    },
+    "career": {
+      "title": "경력",
+      "subtitle": "풀스택 개발자로 성장하며 PL·PM 역할까지 확장한 경험",
+      "current": "재직 중"
+    },
+    "skills": {
+      "title": "기술 스택",
+      "subtitle": "풀스택 개발과 인프라 운영에 활용한 기술"
+    },
+    "credentials": {
+      "title": "학력 · 자격"
+    }
+  },
+  "error": {
+    "generic": "요청 처리 중 오류가 발생했습니다.",
+    "sessionExpired": "인증이 만료되었습니다. 다시 로그인해 주세요."
+  }
+}

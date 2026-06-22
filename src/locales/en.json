@@ -1,0 +1,73 @@
+{
+  "common": {
+    "language": "Language",
+    "loading": "Loading…",
+    "emailPlaceholder": "you@example.com",
+    "passwordMinPlaceholder": "At least 8 characters",
+    "namePlaceholder": "John Doe"
+  },
+  "login": {
+    "title": "Sign in",
+    "subtitle": "Sign in to your account to continue.",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "submitting": "Signing in…",
+    "noAccount": "Don't have an account?",
+    "registerLink": "Sign up",
+    "registeredSuccess": "Registration complete. Please sign in."
+  },
+  "register": {
+    "title": "Sign up",
+    "subtitle": "Create a new account to get started.",
+    "name": "Name",
+    "email": "Email",
+    "birthDate": "Date of birth",
+    "gender": "Gender",
+    "genderSelect": "Select",
+    "genderMale": "Male",
+    "genderFemale": "Female",
+    "genderOther": "Other",
+    "password": "Password",
+    "passwordConfirm": "Confirm password",
+    "passwordConfirmPlaceholder": "Re-enter password",
+    "passwordValid": "Valid",
+    "passwordInvalid": "Password does not meet complexity requirements.",
+    "passwordHint": {
+      "minLength": "At least 8 characters",
+      "uppercase": "Include an uppercase letter",
+      "lowercase": "Include a lowercase letter",
+      "digit": "Include a number",
+      "special": "Include a special character"
+    },
+    "submit": "Sign up",
+    "submitting": "Signing up…",
+    "hasAccount": "Already have an account?",
+    "loginLink": "Sign in",
+    "passwordMismatch": "Passwords do not match."
+  },
+  "home": {
+    "logout": "Sign out",
+    "hero": {
+      "statYears": "Experience",
+      "statRole": "Current Role",
+      "statScope": "Scope"
+    },
+    "career": {
+      "title": "Career",
+      "subtitle": "Growth from full-stack developer to PL/PM responsibilities",
+      "current": "Present"
+    },
+    "skills": {
+      "title": "Tech Stack",
+      "subtitle": "Technologies used across full-stack development and infrastructure"
+    },
+    "credentials": {
+      "title": "Education & Certifications"
+    }
+  },
+  "error": {
+    "generic": "An error occurred while processing your request.",
+    "sessionExpired": "Your session has expired. Please sign in again."
+  }
+}
